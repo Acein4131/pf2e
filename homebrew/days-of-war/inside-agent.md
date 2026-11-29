@@ -303,6 +303,9 @@ in addition to the book's rumors (p. 304–305):
 
 ---
 
+> **For the player:** give them [`inside-agent-handout.md`](inside-agent-handout.md). It
+> covers the same actions as flavor, with no DCs or spoilers.
+
 ## 7. Quick Reference
 
 **Each day:**
