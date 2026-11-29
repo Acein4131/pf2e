@@ -19,6 +19,7 @@ Fame/Infamy can be spent to reroll a Command.
 ### ⚔ Day (Party phase)
 - PCs take their normal **hexploration activities**: travel, Reconnoiter, missions,
   encounters.
+- **Inside agent** (if a PC is in Fort Drelev): they take no Command. Instead they make a Cover check and Covert Actions (`inside-agent.md`).
 - **Each PC takes 1 Command** (§2 of this sheet), in any order around the party's actions.
 - **Change Standing Orders** (free):
   - **A PC is with the army:** change it any time.
